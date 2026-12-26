@@ -19,7 +19,7 @@ const Navbar = () => {
       >
         <div className="container">
           <div className="navbar-brand">
-            <a className="navbar-item" href="https://profile-forme.surge.sh/">
+            <a className="navbar-item" href="https://codewebkhongkho.com/">
               <img
                 src="https://bulma.io/images/bulma-logo.png"
                 width="112"
